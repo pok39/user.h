@@ -1,0 +1,23 @@
+User.h
+
+#ifndef USER_H
+#define USER_H
+
+#include <string>
+#include <vector>
+#include "Book.h"
+using namespace std;
+
+class User {
+private:
+    string name;
+    vector<Book*> borrowedBooks;
+
+public:
+    User(string n);
+    string getName() const;
+    void borrow(Book &book);
+    void returnBook(Book &book);
+};
+
+#endif
